@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D0D0D">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mission Selection"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF" />
+
+        <!-- CATEGORY SECTION -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Category"
+            android:textColor="#AAAAAA"
+            android:layout_marginTop="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <TextView
+                android:id="@+id/greenBtn"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/unselected_bg"
+                android:gravity="center"
+                android:text="🌱 Green"
+                android:textColor="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/waterBtn"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_marginEnd="8dp"
+                android:layout_weight="1"
+                android:background="@drawable/unselected_bg"
+                android:gravity="center"
+                android:text="💧 Blue"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- MISSION TYPE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mission Type"
+            android:textColor="#AAAAAA"
+            android:layout_marginTop="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:weightSum="3">
+
+            <TextView
+                android:id="@+id/plantBtn"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Plant Tree"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/unselected_bg"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/saveWaterBtn"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Save Water"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/unselected_bg"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/cleanGarbageBtn"
+                android:layout_width="0dp"
+                android:layout_height="50dp"
+                android:layout_weight="1"
+                android:text="Clean Area"
+                android:gravity="center"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/unselected_bg"/>
+        </LinearLayout>
+
+        <!-- BEFORE IMAGE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Before Image"
+            android:textColor="#AAAAAA"
+            android:layout_marginTop="20dp"/>
+
+        <ImageView
+            android:id="@+id/beforeImage"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/unselected_bg"
+            android:scaleType="centerCrop" />
+
+        <Button
+            android:id="@+id/captureBeforeBtn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="📸 Capture Before"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#B8FF3D"
+            android:textColor="#000000"/>
+
+        <!-- AFTER IMAGE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="After Image"
+            android:textColor="#AAAAAA"
+            android:layout_marginTop="20dp"/>
+
+        <ImageView
+            android:id="@+id/afterImage"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/unselected_bg"
+            android:scaleType="centerCrop" />
+
+        <Button
+            android:id="@+id/captureAfterBtn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="📸 Capture After"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#B8FF3D"
+            android:textColor="#000000"/>
+
+        <!-- VIDEO SECTION (MINIMAL PROFESSIONAL UI) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add Video"
+            android:textColor="#AAAAAA"
+            android:layout_marginTop="20dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/unselected_bg"
+            android:gravity="center_vertical"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/captureVideoBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:text="🎥 Add Video"
+                android:background="@android:color/transparent"
+                android:textColor="#B8FF3D"/>
+
+            <TextView
+                android:id="@+id/videoStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="No video selected"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <!-- SUBMIT BUTTON -->
+        <Button
+            android:id="@+id/submitBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="🚀 COMPLETE Mission"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#B8FF3D"
+            android:textColor="#000000"/>
+
+    </LinearLayout>
+
+</ScrollView>
